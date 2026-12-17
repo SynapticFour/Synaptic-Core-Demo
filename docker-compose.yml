@@ -13,6 +13,12 @@ services:
       postgres:
         condition: service_healthy
     environment:
+      # No authentication: this is a local demo. Newer Synaptic-Core versions refuse to start without
+      # a token check unless development mode is explicit; the current pin ignores both settings.
+      SC_DEV_MODE: "true"
+      # The server listens on all interfaces inside the container; the loopback port below decides
+      # who can connect.
+      SC_DEV_ALLOW_REMOTE: "true"
       SC_SERVER_BIND_ADDR: "0.0.0.0:8080"
       SC_PUBLIC_BASE_URL: "http://127.0.0.1:8080"
       SC_DATABASE_URL: "postgres://synaptic:synaptic@postgres:5432/synaptic_core"

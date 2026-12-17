@@ -2,7 +2,7 @@
 # Build context must be ../Synaptic-Core
 # SPDX-License-Identifier: Apache-2.0
 
-ARG RUST_IMAGE=rust:1.91.1-bookworm
+ARG RUST_IMAGE=rust:1.99.1-bookworm
 ARG TARGETARCH
 
 FROM ${RUST_IMAGE} AS builder

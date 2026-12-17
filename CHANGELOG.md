@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 ### Changed
+- Builder image `rust:1.99.1-bookworm`: Synaptic-Core uses sqlx 0.9, which needs Rust 1.94.
+- Compose sets `SC_DEV_MODE` and `SC_DEV_ALLOW_REMOTE`: Synaptic-Core starts without authentication only in explicit development mode (Synaptic-Core PR #33).
 - Demos are fail-closed: TES/WES must reach `COMPLETE` or the process exits non-zero.
 - README / walkthroughs describe laptop API smokes (echo stand-in), not samtools/NDVI/MRIQC.
 - Default `make up` requires sibling `../Synaptic-Core`. Pinned clone is `make up-pinned`.
