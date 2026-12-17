@@ -4,7 +4,7 @@
 # Outsiders: use make up-sibling with a local checkout.
 
 ARG SYNAPTIC_CORE_REF=1d4860500195c6b1c8e8f13b9a56fc199d007da5
-ARG RUST_IMAGE=rust:1.91.1-bookworm
+ARG RUST_IMAGE=rust:1.99.1-bookworm
 ARG TARGETARCH
 
 FROM ${RUST_IMAGE} AS builder
